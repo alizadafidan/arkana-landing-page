@@ -1,0 +1,126 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+html,
+body {
+  margin: 0;
+}
+
+.hero-state {
+  height: 100vh;
+  scroll-snap-align: start;
+}
+
+body {
+  background-color: black;
+  color: white;
+}
+
+.text-btn-primary-sm,
+.text-btn-primary-md {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  position: relative;
+  display: inline-block;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 1);
+  background: linear-gradient(
+    106.2deg,
+    #963488 -12.33%,
+    #fc6f32 50.28%,
+    #ff4a59 114.17%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: rgba(255, 255, 255, 1);
+  transition: -webkit-text-fill-color 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+    color 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.text-btn-primary-sm:hover,
+.text-btn-primary-md:hover {
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.text-btn-primary-sm {
+  font-size: 16px;
+  padding: 8px 16px;
+}
+
+.text-btn-primary-md {
+  font-size: 20px;
+  padding: 12px 20px;
+}
+
+.btn-alternative {
+  background: transparent;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 500;
+  color: white;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 2px;
+  transition: all 0.3s ease;
+}
+
+.btn-alternative::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 2px;
+  background: linear-gradient(
+    106.2deg,
+    #963488 -12.33%,
+    #fc6f32 50.28%,
+    #ff4a59 114.17%
+  );
+  border-radius: 50px;
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask-composite: xor;
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+}
+
+.btn-alternative .btn-inner {
+  background: transparent;
+  border: none;
+  border-radius: 48px;
+  position: relative;
+  z-index: 1;
+  color: white;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.btn-alternative:hover .btn-inner {
+  background: linear-gradient(
+    106.2deg,
+    #963488 -12.33%,
+    #fc6f32 50.28%,
+    #ff4a59 114.17%
+  );
+}
+
+.btn-alternative-sm .btn-inner {
+  padding: 8px 20px;
+  font-size: 14px;
+  border-radius: 46px;
+}
+
+.btn-alternative-md .btn-inner {
+  padding: 12px 28px;
+  font-size: 16px;
+  border-radius: 48px;
+}
